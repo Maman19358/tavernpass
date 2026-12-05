@@ -10,6 +10,19 @@ Gno.land testnet **Onyx** (`onyx-1`).
 - Realm: `gno.land/r/g1hlkc3vyxu36ggvxek88zq5jy93savy2warsd27/tavernpass`
 - gnoweb: https://onyx.testnets.gno.land/r/g1hlkc3vyxu36ggvxek88zq5jy93savy2warsd27/tavernpass
 
+## Live on Onyx ✅
+
+Deployed 5 Dec 2026, smoke-tested end-to-end:
+
+| Step | Tx hash | Height |
+|---|---|---|
+| `addpkg` deploy | `BUwv1b7T0LZTRyBQH/NLfnMjJJDNVNLAd5DLDAIkMp0=` | 1641995 |
+| `CreateEvent("Gnome Tavern Demo Night", 100, sha256(code))` → id 1 | `Ej1VDYDs2mCDvgG7yunEkzItKAr0yTrUJlfSODugBKo=` | 1642009 |
+| `ClaimBadge(1, code)` | `RJSJ7tIVPyicwP017Il6C07G17L5gSgL+EpVXHijGKA=` | 1642011 |
+
+Demo event page (1/100 badges claimed, holder list live):
+https://onyx.testnets.gno.land/r/g1hlkc3vyxu36ggvxek88zq5jy93savy2warsd27/tavernpass:e/1
+
 ## How it works
 
 | Function | What it does |
